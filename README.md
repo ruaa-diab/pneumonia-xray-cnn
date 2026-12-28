@@ -2,7 +2,7 @@
 
 A convolutional network that looks at a chest X-ray and says whether it shows pneumonia. It finds 398 of the 411 pneumonia cases in the test set.
 
-Amal Alwahidi and I made it together for our machine learning course at Birzeit University.
+[Amal Alwahidi](https://github.com/amaln2002) and I made it together for our machine learning course at Birzeit University.
 
 ## Results
 
@@ -52,4 +52,4 @@ jupyter notebook pneumonia_cnn.ipynb
 
 ## Who made it
 
-Ruaa Diab and Amal Alwahidi, January 2026.
+Ruaa Diab and [Amal Alwahidi](https://github.com/amaln2002), January 2026.
